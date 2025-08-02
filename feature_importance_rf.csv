@@ -1,0 +1,79 @@
+Feature,Importance
+ Average Packet Size,0.05909367746748733
+ Packet Length Std,0.051259681794503034
+ Flow Packets/s,0.04419814693323497
+ Subflow Fwd Bytes,0.04413075006823657
+ Packet Length Mean,0.043264206577913016
+Init_Win_bytes_forward,0.042925252887460484
+Fwd Packets/s,0.041257422901480455
+Total Length of Fwd Packets,0.039642997178386805
+ Avg Bwd Segment Size,0.03700227493221012
+ Bwd Packet Length Mean,0.035985618105379084
+ Destination Port,0.035656469847741394
+ Bwd Packets/s,0.03313850847911135
+ Avg Fwd Segment Size,0.03166885221975055
+ Bwd Header Length,0.030890895836126035
+ Fwd Header Length,0.03053919536056145
+ Fwd Packet Length Max,0.03036235005936665
+ Fwd Header Length.1,0.029849329164872155
+ Packet Length Variance,0.026143829604171453
+ Fwd Packet Length Mean,0.025701565178822668
+ Subflow Bwd Packets,0.02352283889547801
+Flow Bytes/s,0.02271641225741078
+ Total Length of Bwd Packets,0.02191821076465257
+ Total Backward Packets,0.018863299843446438
+Subflow Fwd Packets,0.01782849406444849
+ Total Fwd Packets,0.017611773071964376
+ min_seg_size_forward,0.01756153950900275
+ Subflow Bwd Bytes,0.017126918563430054
+Bwd Packet Length Max,0.016848931771913423
+ Fwd Packet Length Min,0.012002929599011633
+ Max Packet Length,0.011028663724944337
+ Flow IAT Max,0.010543600868221167
+ Flow IAT Mean,0.010521909852864497
+ act_data_pkt_fwd,0.010256748953597409
+ Flow Duration,0.009676576858099735
+Fwd IAT Total,0.007853002186532934
+ Min Packet Length,0.007646452937290544
+ Fwd IAT Max,0.006829447972289698
+ Fwd IAT Mean,0.0059361562379698085
+ Fwd IAT Min,0.004795939751650786
+ Down/Up Ratio,0.004509240075815457
+ Flow IAT Std,0.003956934368810394
+ Flow IAT Min,0.002220508905389404
+ Bwd IAT Max,0.001600683090311825
+Bwd IAT Total,0.0013956105501865001
+ Bwd IAT Mean,0.0012775239155608455
+ Bwd IAT Min,0.0012386268128907433
+ Init_Win_bytes_backward,0.0
+ Bwd Packet Length Std,0.0
+ Bwd Packet Length Min,0.0
+ Active Max,0.0
+ Fwd Packet Length Std,0.0
+Active Mean,0.0
+ Active Std,0.0
+ Bwd Avg Packets/Bulk,0.0
+ Active Min,0.0
+Idle Mean,0.0
+ Idle Std,0.0
+ Idle Max,0.0
+Bwd Avg Bulk Rate,0.0
+Fwd PSH Flags,0.0
+ Bwd Avg Bytes/Bulk,0.0
+ Fwd Avg Bulk Rate,0.0
+ Fwd URG Flags,0.0
+ Bwd URG Flags,0.0
+ Bwd IAT Std,0.0
+FIN Flag Count,0.0
+ SYN Flag Count,0.0
+ RST Flag Count,0.0
+ PSH Flag Count,0.0
+ ACK Flag Count,0.0
+ URG Flag Count,0.0
+ CWE Flag Count,0.0
+ ECE Flag Count,0.0
+ Fwd IAT Std,0.0
+ Bwd PSH Flags,0.0
+Fwd Avg Bytes/Bulk,0.0
+ Fwd Avg Packets/Bulk,0.0
+ Idle Min,0.0

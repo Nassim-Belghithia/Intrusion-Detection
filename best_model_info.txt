@@ -1,0 +1,10 @@
+Best Model: Decision Tree
+Accuracy: 0.9962
+File: best_model_decision_tree.joblib
+Type: Traditional ML
+
+All Results:
+Decision Tree: 0.9962
+Random Forest: 0.9948
+Gradient Boosting: 0.9917
+Logistic Regression: 0.8740

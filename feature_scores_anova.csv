@@ -1,0 +1,79 @@
+Feature,F_Score
+Init_Win_bytes_forward,2458.6142228863173
+ Bwd Packet Length Mean,2439.9509282190747
+ Avg Bwd Segment Size,2439.9509282190747
+ Packet Length Mean,2407.067105169517
+ Average Packet Size,2360.56924524757
+ Total Length of Bwd Packets,2076.259554058412
+ Subflow Bwd Bytes,2076.259554058412
+ Fwd Packet Length Max,1957.800843558386
+ Min Packet Length,1903.4192426615225
+Bwd Packet Length Max,1810.581111389904
+ Packet Length Variance,1606.9216524477367
+ Destination Port,1556.3785018592107
+ Max Packet Length,1550.2516760176588
+ Fwd Packet Length Min,1539.4055332956007
+ Packet Length Std,1475.4094387771784
+ Fwd Packet Length Mean,1361.6997798157759
+ Avg Fwd Segment Size,1361.6997798157759
+ Bwd Header Length,1095.1682070769998
+ Bwd IAT Min,755.3902523476385
+ Bwd Packets/s,699.635573338034
+Flow Bytes/s,530.5788612290357
+Fwd Packets/s,509.3646921338679
+ Flow IAT Mean,481.9795084671628
+ Flow Packets/s,438.05294060228834
+ Subflow Fwd Bytes,416.81226460298655
+Total Length of Fwd Packets,416.81226460298655
+ min_seg_size_forward,416.36110562928206
+ Flow Duration,388.43687272169615
+Bwd IAT Total,373.42435538633265
+ Bwd IAT Max,368.5427764907945
+ Bwd IAT Mean,350.10631162318674
+ Flow IAT Max,298.5790357339676
+ Fwd IAT Min,290.0570434038746
+ Fwd Header Length.1,265.705493092554
+ Fwd Header Length,265.705493092554
+ Flow IAT Min,208.64811990300674
+ Down/Up Ratio,167.01158529579652
+Subflow Fwd Packets,152.70630619680333
+ Total Fwd Packets,152.70630619680333
+ Fwd IAT Max,56.26364147134102
+ Subflow Bwd Packets,46.385408649159764
+ Total Backward Packets,46.385408649159764
+Fwd IAT Total,36.974334073544895
+ Flow IAT Std,36.352489433334995
+ Fwd IAT Mean,4.9531244448042715
+ act_data_pkt_fwd,0.5753718192015816
+ Fwd Packet Length Std,
+ Bwd Packet Length Min,
+ Bwd Packet Length Std,
+ Fwd IAT Std,
+ Bwd IAT Std,
+Fwd PSH Flags,
+ Bwd PSH Flags,
+ Fwd URG Flags,
+ Bwd URG Flags,
+FIN Flag Count,
+ SYN Flag Count,
+ RST Flag Count,
+ PSH Flag Count,
+ ACK Flag Count,
+ URG Flag Count,
+ CWE Flag Count,
+ ECE Flag Count,
+Fwd Avg Bytes/Bulk,
+ Fwd Avg Packets/Bulk,
+ Fwd Avg Bulk Rate,
+ Bwd Avg Bytes/Bulk,
+ Bwd Avg Packets/Bulk,
+Bwd Avg Bulk Rate,
+ Init_Win_bytes_backward,
+Active Mean,
+ Active Std,
+ Active Max,
+ Active Min,
+Idle Mean,
+ Idle Std,
+ Idle Max,
+ Idle Min,

@@ -1,0 +1,13 @@
+Feature Selection Summary
+==============================
+
+Top 10 features by Random Forest Importance:
+[' Average Packet Size', ' Packet Length Std', ' Flow Packets/s', ' Subflow Fwd Bytes', ' Packet Length Mean', 'Init_Win_bytes_forward', 'Fwd Packets/s', 'Total Length of Fwd Packets', ' Avg Bwd Segment Size', ' Bwd Packet Length Mean']
+
+Top 10 features by ANOVA F-score:
+['Init_Win_bytes_forward', ' Bwd Packet Length Mean', ' Avg Bwd Segment Size', ' Packet Length Mean', ' Average Packet Size', ' Total Length of Bwd Packets', ' Subflow Bwd Bytes', ' Fwd Packet Length Max', ' Min Packet Length', 'Bwd Packet Length Max']
+
+Top 10 features by Correlation:
+['Init_Win_bytes_forward', ' Avg Bwd Segment Size', ' Bwd Packet Length Mean', ' Packet Length Mean', ' Average Packet Size', ' Subflow Bwd Bytes', ' Total Length of Bwd Packets', ' Fwd Packet Length Max', ' Min Packet Length', 'Bwd Packet Length Max']
+
+Common features across all methods: [' Avg Bwd Segment Size', ' Average Packet Size', ' Bwd Packet Length Mean', 'Init_Win_bytes_forward', ' Packet Length Mean']

@@ -1,0 +1,23 @@
+Feature Selection Model Comparison
+========================================
+
+Selected features: ['Init_Win_bytes_forward', ' Avg Bwd Segment Size', ' Bwd Packet Length Mean', ' Packet Length Mean', ' Average Packet Size']
+
+Decision Tree:
+  Full features: 0.9902 accuracy, 0.78s
+  Selected features: 0.9573 accuracy, 0.11s
+  Accuracy difference: -0.0329
+  Time improvement: +85.9%
+
+Random Forest:
+  Full features: 0.9833 accuracy, 1.83s
+  Selected features: 0.9574 accuracy, 1.00s
+  Accuracy difference: -0.0259
+  Time improvement: +45.4%
+
+Logistic Regression:
+  Full features: 0.8571 accuracy, 0.37s
+  Selected features: 0.7978 accuracy, 0.05s
+  Accuracy difference: -0.0593
+  Time improvement: +87.6%
+
