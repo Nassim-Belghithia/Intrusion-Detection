@@ -5,6 +5,7 @@ Multi-Class Intrusion Detection Model Usage Example
 
 import joblib
 import numpy as np
+import pandas as pd
 
 def load_multiclass_model(model_name="multiclass_model_decision_tree"):
     """Load the multi-class model and related components"""
@@ -43,11 +44,11 @@ if __name__ == "__main__":
     model, scaler, encoder = load_multiclass_model()
     
     # Example: Create random network data (replace with real data)
-    sample_data = np.random.rand(1, 78)  # 78 features
+    sample_data = pd.read_csv('cicids2017Test.csv') # 78 features
     
     # Predict attack type
-    result = predict_attack_type(model, scaler, encoder, sample_data)
-    
-    print(f"Predicted Attack Type: {result['attack_type']}")
-    print(f"Confidence: {result['confidence']:.3f}")
-    print(f"All possible classes: {result['all_classes']}")
+  # Predict attack type
+for i, row in sample_data.iterrows():
+    result = predict_attack_type(model, scaler, encoder, row.values)
+    print(f"Line {i}: Predicted Attack = {result['attack_type']} | Confidence = {result['confidence']:.3f}")
+

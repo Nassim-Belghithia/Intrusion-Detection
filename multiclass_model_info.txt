@@ -2,11 +2,11 @@ Multi-Class Intrusion Detection Model Results
 ==================================================
 
 Best Model: Gradient Boosting
-Best Accuracy: 0.9788
+Best Accuracy: 0.9801
 Best Model File: multiclass_model_gradient_boosting.joblib
 
 All Results:
-Decision Tree: 0.9707 accuracy, 0.54s
-Random Forest: 0.9765 accuracy, 2.26s
-Gradient Boosting: 0.9788 accuracy, 149.44s
-Logistic Regression: 0.8953 accuracy, 3.21s
+Decision Tree: 0.9748 accuracy, 1.17s
+Random Forest: 0.9788 accuracy, 5.02s
+Gradient Boosting: 0.9801 accuracy, 323.35s
+Logistic Regression: 0.8964 accuracy, 6.29s

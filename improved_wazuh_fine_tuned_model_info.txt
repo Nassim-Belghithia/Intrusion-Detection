@@ -1,0 +1,11 @@
+Improved Fine-tuned Wazuh Intrusion Detection Model Results
+============================================================
+Best Model: Gradient Boosting
+Accuracy: 1.0000
+Cross-validation: 1.0000 (+/- 0.0000)
+Training Time: 0.59 seconds
+Number of Features: 62
+Selected Features: 30
+Classes: ['account_manipulation', 'brute_force', 'privilege_escalation', 'suspicious_activity', 'system_administration']
+Feature Columns: ['hour', 'day_of_week', 'month', 'is_weekend', 'is_business_hour', 'is_night', 'is_morning', 'is_afternoon', 'is_evening', 'agent_count', 'unique_agents', 'rule_level_numeric', 'rule_id_numeric', 'mitre_technique_count', 'has_mitre_technique', 'agent_name_encoded', 'agent_type_encoded', 'tactic_encoded', 'severity_high', 'severity_medium', 'severity_low', 'keyword_attack', 'keyword_brute', 'keyword_force', 'keyword_password', 'keyword_login', 'keyword_failed', 'keyword_successful', 'keyword_suspicious', 'keyword_malware', 'keyword_virus', 'keyword_exploit', 'keyword_vulnerability', 'keyword_scan', 'keyword_port', 'keyword_connection', 'keyword_network', 'keyword_firewall', 'keyword_access', 'keyword_denied', 'keyword_authentication', 'keyword_authorization', 'keyword_session', 'keyword_timeout', 'keyword_error', 'keyword_ssh', 'keyword_web', 'keyword_database', 'keyword_admin', 'keyword_privilege', 'keyword_escalation', 'keyword_container', 'keyword_docker', 'keyword_kubernetes', 'keyword_process', 'keyword_injection', 'keyword_file', 'keyword_system', 'keyword_permission', 'keyword_group', 'keyword_domain', 'keyword_service']
+Selected Feature Indices: [11, 17, 18, 19, 24, 25, 26, 28, 33, 34, 35, 38, 41, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61]

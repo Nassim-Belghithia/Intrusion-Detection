@@ -1,0 +1,8 @@
+Fine-tuned Wazuh Intrusion Detection Model Results
+==================================================
+Model: Gradient Boosting (Fine-tuned)
+Accuracy: 1.0000
+Training Time: 0.18 seconds
+Number of Features: 37
+Classes: ['account_manipulation', 'brute_force', 'privilege_escalation', 'suspicious_activity', 'system_administration']
+Feature Columns: ['hour', 'day_of_week', 'month', 'is_weekend', 'is_business_hour', 'agent_count', 'unique_agents', 'rule_level_numeric', 'rule_id_numeric', 'mitre_technique_count', 'has_mitre_technique', 'agent_name_encoded', 'tactic_encoded', 'keyword_attack', 'keyword_brute', 'keyword_force', 'keyword_password', 'keyword_login', 'keyword_failed', 'keyword_successful', 'keyword_suspicious', 'keyword_malware', 'keyword_virus', 'keyword_exploit', 'keyword_vulnerability', 'keyword_scan', 'keyword_port', 'keyword_connection', 'keyword_network', 'keyword_firewall', 'keyword_access', 'keyword_denied', 'keyword_authentication', 'keyword_authorization', 'keyword_session', 'keyword_timeout', 'keyword_error']
